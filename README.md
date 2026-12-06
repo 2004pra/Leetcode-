@@ -203,6 +203,7 @@ If you want difficulty breakdown, we can generate it too, but it requires storin
 | [3643-flip-square-submatrix-vertically](https://github.com/2004pra/Leetcode-/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/2004pra/Leetcode-/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/2004pra/Leetcode-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/2004pra/Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -413,6 +414,7 @@ If you want difficulty breakdown, we can generate it too, but it requires storin
 | [3713-longest-balanced-substring-i](https://github.com/2004pra/Leetcode-/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/2004pra/Leetcode-/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3798-largest-even-number](https://github.com/2004pra/Leetcode-/tree/main/3798-largest-even-number/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/2004pra/Leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3889-mirror-frequency-distance](https://github.com/2004pra/Leetcode-/tree/main/3889-mirror-frequency-distance/) | Medium |
 | [3913-sort-vowels-by-frequency](https://github.com/2004pra/Leetcode-/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 ## Bit Manipulation
