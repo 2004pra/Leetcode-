@@ -11,7 +11,7 @@
 class Solution {
 public:
     ListNode* rotateRight(ListNode* head, int k) {
-        if(head==NULL || head->next==NULL) return head;
+         if(head==NULL || head->next==NULL) return head;
          ListNode* temp = head;
          int n=1;
          while(temp->next!=NULL){
@@ -33,13 +33,6 @@ public:
 
             
            
-         return newNode;       
-                
-            
-           
-            
-              
-       
-
+         return newNode; 
     }
 };
